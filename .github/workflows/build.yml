@@ -69,6 +69,8 @@ jobs:
           name: OpenDraw-linux
           path: OpenDraw-*.AppImage
           if-no-files-found: error
+          # cota de artifacts e da conta inteira; releases levam os pacotes de forma permanente
+          retention-days: 3
 
       # Full logs need a GitHub login; this puts the end of the log in a public annotation.
       - name: Report failure
@@ -133,6 +135,8 @@ jobs:
           name: OpenDraw-windows
           path: OpenDraw-*.zip
           if-no-files-found: error
+          # cota de artifacts e da conta inteira; releases levam os pacotes de forma permanente
+          retention-days: 3
 
       - name: Report failure
         if: failure()
